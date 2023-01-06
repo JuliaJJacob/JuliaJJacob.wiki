@@ -1,3 +1,7 @@
+# Postman Collections examples
+Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-collections)
+***
+
 # SPB Bank test documentation examples
 
 ## System under test (SUT):
