@@ -2,7 +2,7 @@
 
 ## System under test (SUT):
 
-The decomposition of the tested system is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map)
+The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map)
 
 ## The list of priority functions and components that are involved in the work:
 
@@ -19,3 +19,7 @@ The decomposition of the tested system is presented in a mind map: [Mind Map](ht
 * Functional testing
 * Security
 * GUI
+
+## Test Case Examples: [Test Case Examples](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-Examples)
+
+## Defects Examples: [Bug reports in Jira](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Bug-reports-in-Jira)
