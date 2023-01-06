@@ -1,1 +1,21 @@
-Examples of test documentation, API tests, etc
+# SPB Bank test documentation examples
+
+## System under test (SUT):
+
+The decomposition of the tested system is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map)
+
+## The list of priority functions and components that are involved in the work:
+
+* Authorization
+* Settings
+* Overview
+* Accounts
+* Payments
+![Скриншот 2023-01-06 17 26 59 copy](https://user-images.githubusercontent.com/87046055/211044962-c9d4e9b7-028d-4138-aa8d-dc9bb26124dc.png)
+
+
+## Determining the required types of testing:
+
+* Functional testing
+* Security
+* GUI
