@@ -4,8 +4,6 @@ Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-co
 ***
 # :video_game: Steam game launcher test documentation examples 
 
-**System under test (SUT):**
-
 The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-Steam)
 
 ### Test Case Examples: [Test Case Examples](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-examples:-Steam)
