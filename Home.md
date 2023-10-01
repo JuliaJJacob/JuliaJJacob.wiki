@@ -8,9 +8,9 @@ Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-co
 
 The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-Steam)
 
-## Test Case Examples: [Test Case Examples](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-examples:-Steam)
+### Test Case Examples: [Test Case Examples](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-examples:-Steam)
 
-## Defects Examples: [Bug reports](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Bug-reports:-Steam)
+### Defects Examples: [Bug reports](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Bug-reports:-Steam)
 
 ***
 
@@ -35,6 +35,6 @@ The decomposition of the tested system components is presented in a mind map: [M
 * Security
 * GUI
 
-## Test Case Examples: [Test Case Examples in TestGear](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-Examples:-BSPB)
+### Test Case Examples: [Test Case Examples in TestGear](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Test-Case-Examples:-BSPB)
 
-## Defects Examples: [Bug reports in Jira](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Bug-reports-(Jira):-BSPB)
+### Defects Examples: [Bug reports in Jira](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Bug-reports-(Jira):-BSPB)
