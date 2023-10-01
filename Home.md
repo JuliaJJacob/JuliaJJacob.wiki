@@ -1,8 +1,8 @@
-# Postman Collections 
+# :incoming_envelope: Postman Collections 
 Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-collections)
 
 ***
-# Steam game launcher test documentation examples 
+# :video_game: Steam game launcher test documentation examples 
 
 The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-Steam)
 
