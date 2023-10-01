@@ -14,8 +14,6 @@ The decomposition of the tested system components is presented in a mind map: [M
 
 # :briefcase: SPB Bank test documentation examples
 
-**System under test (SUT):**
-
 The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-BSPB)
 
 **The list of priority functions and components that are involved in the work:**
