@@ -3,15 +3,18 @@ Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-co
 
 ***
 # Steam game launcher test documentation examples 
+
+The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-Steam)
+
 Repository link: [Postman collections](https://drive.google.com/file/d/17abYYCcuFUMwDN-4Q8ehIUmGMCM3jfnE/view?usp=drive_link)
 
 ***
 
-# SPB Bank test documentation examples
+# :briefcase: SPB Bank test documentation examples
 
 ## System under test (SUT):
 
-The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map)
+The decomposition of the tested system components is presented in a mind map: [Mind Map](https://github.com/JuliaJJacob/JuliaJJacob/wiki/Mind-Map:-Bank-of-Saint-Petersburg)
 
 ## The list of priority functions and components that are involved in the work:
 
