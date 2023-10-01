@@ -1,5 +1,9 @@
 # Postman Collections examples
 Repository link: [Postman collections](https://github.com/JuliaJJacob/Postman-collections)
+
+***
+# Steam game launcher test documentation examples [Link to Google Drive](https://drive.google.com/file/d/17abYYCcuFUMwDN-4Q8ehIUmGMCM3jfnE/view?usp=drive_link)
+
 ***
 
 # SPB Bank test documentation examples
