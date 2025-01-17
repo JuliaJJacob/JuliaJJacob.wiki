@@ -1,4 +1,4 @@
-## 🐍 : Python autotests (Selenium)
+## 🐍 Python autotests (Selenium)
 How I think when I design autotests: [Example with comments](https://github.com/JuliaJJacob/dec_24/blob/main/test/test_site.py)
 
 ***
